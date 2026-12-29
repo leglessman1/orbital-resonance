@@ -1,6 +1,6 @@
 # Orbital Resonance
 
-An open build for a large kinetic sculpture: a steel ball rolling a circular track, three pendulums, and coils that turn motion into a small electrical reserve. Every milliwatt that reserve collects goes back into keeping the ball moving.
+An open build (Grok physics focused build) for a large kinetic sculpture: a steel ball rolling a circular track, three pendulums, and coils that turn motion into a small electrical reserve. Every milliwatt that reserve collects goes back into keeping the ball moving.
 
 The design comes from a December 2026 conversation about Reidar Finsrud’s magnetic-pendulum sculpture. The aim there was a machine that, after one gentle start, keeps circulating for years with no one touching it. This repository is that design, written so other people can build it, measure it, and change it.
 
