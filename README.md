@@ -4,6 +4,13 @@ An open build for a large kinetic sculpture: a steel ball rolling a circular tra
 
 The design comes from a December 2026 conversation about Reidar Finsrud’s magnetic-pendulum sculpture. The aim there was a machine that, after one gentle start, keeps circulating for years with no one touching it. This repository is that design, written so other people can build it, measure it, and change it.
 
+"I asked: 'OK. so, i spin a ball using 2J (Jewels) of energy and I get motion for a minimum of 2 years, possibly?'"
+and the answer was:
+"Yes — with the full system we’ve outlined, that is a reasonable expectation.
+You supply roughly 2–5 J once (a hand spin to get the ball and pendulums moving). After that, the sculpture is no longer running on that initial energy. The sprung base continuously couples ordinary ambient vibration into the harvesters, the onboard electronics use a fraction of that power to sense speed and apply corrective pulses, and the net balance stays positive.
+Under those conditions a well-built, covered, ~2 m version can keep the ball circulating for a minimum of about 2 years without further human intervention, and often considerably longer (several years to a decade is plausible before gradual mechanical wear becomes noticeable).
+The 2 J is only the starter motor. The years of motion come from the steady, low-level ambient energy the design is built to collect and return to the ball."
+
 This is not a perpetual-motion machine. A closed set of magnets, levers, and a rolling ball cannot run forever. Any long run has to be paid for by energy from outside the mechanism, mostly ordinary building vibration collected through a sprung base. The sculpture also cannot power a home. The interesting question is narrower: at this size, does harvested vibration beat the ball’s losses?
 
 ## Design point
