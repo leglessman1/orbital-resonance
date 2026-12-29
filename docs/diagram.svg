@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" font-family="Georgia, serif">
+  <rect width="980" height="460" fill="#f7f4ee"/>
+  <text x="40" y="36" font-size="18" fill="#1c1a17">Top view</text>
+  <text x="520" y="36" font-size="18" fill="#1c1a17">Side view, one station</text>
+
+  <g transform="translate(230,250)">
+    <circle r="150" fill="none" stroke="#1c1a17" stroke-width="8"/>
+    <circle r="132" fill="none" stroke="#8a8175" stroke-width="1"/>
+    <circle r="6" fill="#1c1a17"/>
+    <g stroke="#1c1a17" fill="none" stroke-width="2">
+      <line x1="0" y1="0" x2="0" y2="-118"/>
+      <line x1="0" y1="0" x2="102" y2="59"/>
+      <line x1="0" y1="0" x2="-102" y2="59"/>
+    </g>
+    <g fill="#9a3412">
+      <circle cx="0" cy="-126" r="7"/>
+      <circle cx="109" cy="63" r="7"/>
+      <circle cx="-109" cy="63" r="7"/>
+    </g>
+    <text x="0" y="-168" text-anchor="middle" font-size="13" fill="#1c1a17">ball path 2 m</text>
+    <text x="0" y="196" text-anchor="middle" font-size="13" fill="#5c564e">pivots at the rim, 120 apart</text>
+  </g>
+
+  <g transform="translate(560,70)">
+    <line x1="40" y1="300" x2="360" y2="300" stroke="#1c1a17" stroke-width="2"/>
+    <path d="M70 300 q10 18 20 0 q10 18 20 0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+    <path d="M250 300 q10 18 20 0 q10 18 20 0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+    <rect x="60" y="250" width="280" height="14" fill="#d9d3c7" stroke="#1c1a17"/>
+    <line x1="300" y1="250" x2="300" y2="110" stroke="#1c1a17" stroke-width="3"/>
+    <circle cx="300" cy="110" r="4" fill="#1c1a17"/>
+    <line x1="300" y1="110" x2="250" y2="230" stroke="#1c1a17" stroke-width="3"/>
+    <rect x="286" y="124" width="16" height="10" fill="#9a3412"/>
+    <circle cx="246" cy="238" r="8" fill="#9a3412"/>
+    <ellipse cx="232" cy="250" rx="22" ry="8" fill="none" stroke="#9a3412" stroke-width="3"/>
+    <path d="M120 236 h70" stroke="#1c1a17" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="118" cy="230" r="12" fill="#c5ccd3" stroke="#1c1a17"/>
+    <text x="70" y="78" font-size="13" fill="#5c564e">clear cover rides on the base</text>
+    <text x="118" y="218" font-size="12" fill="#5c564e">ball</text>
+    <text x="250" y="100" font-size="12" fill="#5c564e">pivot</text>
+    <text x="196" y="278" font-size="12" fill="#9a3412">tip coil</text>
+    <text x="70" y="340" font-size="13" fill="#5c564e">springs under the whole platform</text>
+  </g>
+</svg>

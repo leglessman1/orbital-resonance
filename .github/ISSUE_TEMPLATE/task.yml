@@ -1,0 +1,29 @@
+name: Build task
+description: A measurement, drawing, or part of the sculpture you want to take on
+title: "[task] "
+labels: []
+body:
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      options:
+        - Desktop prototype (about 200 mm)
+        - Mid-size ring (about 700 mm)
+        - Full size (about 2 m)
+        - Firmware or tools
+        - Docs
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: What you will make or measure
+      description: Include the setup and the unit if this is a measurement.
+    validations:
+      required: true
+  - type: textarea
+    id: assumptions
+    attributes:
+      label: Assumptions
+      description: If you are changing a power or runtime figure, show the formula.
